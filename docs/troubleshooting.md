@@ -20,6 +20,15 @@
 - 설치 위치가 PATH에 들어있는지 확인합니다.
 - AI 에이전트에게 `which codex`, `which claude`, Windows에서는 `where.exe codex`, `where.exe claude` 결과를 보여줍니다.
 
+Claude Code native installer가 성공했는데 `claude` 명령을 찾지 못하면 먼저 아래를 확인합니다.
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+claude --version
+```
+
+이 명령으로 해결되면 AI 에이전트에게 사용하는 shell 설정 파일에 PATH를 영구 반영해 달라고 요청하세요.
+
 ### Node.js 또는 npm 없음
 
 npm 설치 방식을 쓰려면 Node.js와 npm이 필요합니다.

@@ -63,6 +63,13 @@ claude --version
 claude
 ```
 
+설치가 성공했는데 `claude` 명령을 찾지 못하면 `~/.local/bin`이 PATH에 없을 수 있습니다.
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+claude --version
+```
+
 ## 4. 막히면
 
 오류 메시지를 줄이지 말고 그대로 AI 에이전트에게 전달하세요.

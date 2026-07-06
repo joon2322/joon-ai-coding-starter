@@ -62,6 +62,13 @@ claude --version
 claude
 ```
 
+설치가 성공했는데 `claude` 명령을 찾지 못하면 `~/.local/bin`이 PATH에 없을 수 있습니다.
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+claude --version
+```
+
 ## 4. 권한 오류가 날 때
 
 `EACCES`, `permission denied`가 나오면 바로 `sudo npm install -g`로 밀어붙이지 말고 AI 에이전트에게 오류를 보여주세요.
